@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+
+        <!-- Dashboard -->
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@android:drawable/ic_menu_view"
+            android:title="Dashboard" />
+
+        <!-- Employee -->
+        <item
+            android:id="@+id/nav_employee"
+            android:icon="@android:drawable/ic_menu_my_calendar"
+            android:title="Employees" />
+
+        <!-- Orders -->
+        <item
+            android:id="@+id/nav_orders"
+            android:icon="@android:drawable/ic_menu_sort_by_size"
+            android:title="Orders" />
+
+        <!-- Sales Points -->
+        <item
+            android:id="@+id/nav_sales"
+            android:icon="@android:drawable/ic_menu_mapmode"
+            android:title="Sales Points" />
+
+        <!-- Menu -->
+        <item
+            android:id="@+id/nav_menu"
+            android:icon="@android:drawable/ic_menu_preferences"
+            android:title="Menu" />
+
+        <!-- Profile -->
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="Profile" />
+    </group>
+
+    <!-- Separator -->
+    <item android:title="" />
+
+    <!-- Log Out Button -->
+    <item android:title="" />
+
+    <item
+        android:id="@+id/nav_logout"
+        android:icon="@drawable/ic_logout"
+        android:title="Log Out" />
+</menu>
